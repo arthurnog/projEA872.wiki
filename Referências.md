@@ -10,4 +10,4 @@
 
 <a href="https://www.geeksforgeeks.org/find-two-rectangles-overlap/">Rectangle Overlap</a>
 
-<a href="https://www.cplusplus.com/doc/tutorial/files/">ifstrream/ofstream</a>
+<a href="https://www.cplusplus.com/doc/tutorial/files/">ifstream/ofstream</a>
