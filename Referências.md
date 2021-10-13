@@ -9,3 +9,5 @@
 <a href="https://www.parallelrealities.co.uk/tutorials/bad/bad2.php">Tutorial movimento asteroids</a>
 
 <a href="https://www.geeksforgeeks.org/find-two-rectangles-overlap/">Rectangle Overlap</a>
+
+<a href="https://www.cplusplus.com/doc/tutorial/files/">ifstrream/ofstream</a>
