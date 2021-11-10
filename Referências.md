@@ -11,3 +11,5 @@
 <a href="https://www.geeksforgeeks.org/find-two-rectangles-overlap/">Rectangle Overlap</a>
 
 <a href="https://www.cplusplus.com/doc/tutorial/files/">ifstream/ofstream</a>
+
+https://stackoverflow.com/questions/31365160/sdl-show-score-on-screen
